@@ -1,0 +1,10 @@
+[
+  { "id": "Estradiol", "x": 0, "y": 0, "group": "promoter" },
+  { "id": "SHBG", "x": 100, "y": 0, "group": "modulator" },
+  { "id": "Testosterone", "x": 0, "y": 100, "group": "inhibitor" },
+  { "id": "TGF-β", "x": 100, "y": 100, "group": "inhibitor" },
+  { "id": "Wnt Signaling", "x": -100, "y": 0, "group": "prerequisite" },
+  { "id": "Leptin", "x": -100, "y": 100, "group": "prerequisite" },
+  { "id": "Intramammary Fat", "x": 0, "y": -100, "group": "structural" },
+  { "id": "Breast Development", "x": 0, "y": 200, "group": "outcome" }
+]
